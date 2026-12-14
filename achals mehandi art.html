@@ -1,0 +1,917 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Achal's Mehandi Arts | Luxury Bridal Mehndi</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+:root {
+    --gold: #c5a46d;
+    --dark: #211711;
+    --cream: #f8f2e9;
+    --brown: #493023;
+    --light: #e8d9c4;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--cream);
+    color: var(--dark);
+    font-family: 'DM Sans', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+h1, h2, h3 {
+    font-family: 'Cormorant Garamond', serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* NAVBAR */
+
+header {
+    height: 90px;
+    padding: 0 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #211711;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-family: 'Cormorant Garamond';
+    font-size: 29px;
+    color: var(--gold);
+    letter-spacing: 2px;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    font-size: 12px;
+    letter-spacing: 2px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+/* HERO */
+
+.hero {
+    min-height: 650px;
+    background:
+    linear-gradient(90deg, rgba(20,12,8,.92), rgba(20,12,8,.3)),
+    url('https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q_2HGEUY_wk3sWsphetTjvHPBFcySDSbZqm5XOF8QEM0yEybG-FuXGsbyoeTJwkQ6381AUsXyCnYbrpWAymeahuIY0aovWKfGN9qc-VfMvJVP2AtemyfH88ramrW8Br0jkjgix=s1360-w1360-h1020-rw') center/cover;
+    display: flex;
+    align-items: center;
+    padding: 8%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.tag {
+    color: var(--gold);
+    letter-spacing: 5px;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(55px, 8vw, 100px);
+    line-height: .95;
+    font-weight: 500;
+}
+
+.hero h1 span {
+    color: var(--gold);
+    font-style: italic;
+}
+
+.hero p {
+    margin-top: 25px;
+    color: #e2d7cb;
+    line-height: 1.9;
+    max-width: 450px;
+}
+
+.gold-btn {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 17px 32px;
+    background: var(--gold);
+    color: #211711;
+    font-size: 11px;
+    letter-spacing: 2px;
+    transition: .3s;
+    border: none;
+    cursor: pointer;
+}
+
+.gold-btn:hover {
+    background: white;
+    transform: translateY(-4px);
+}
+
+/* COMMON SECTION */
+
+section {
+    padding: 100px 8%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.section-title small {
+    color: var(--gold);
+    letter-spacing: 4px;
+    font-size: 11px;
+}
+
+.section-title h2 {
+    font-size: 55px;
+    font-weight: 500;
+    margin-top: 10px;
+}
+
+/* ABOUT */
+
+.about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.about-image {
+    min-height: 470px;
+    background: url(https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Tg9jQoioEY-ZGDqTSCHL7FRxmm2vNv7ATnizqXvQoEBbth_JVICAQCc0x0M2_SYEmFCloNQwRAW7QSkJkrmKuDPtgckQG68FgIjROM4oCAhvBs_O4qKBkoFoffch2hmwxAj_574g=s1360-w1360-h1020-rw;)
+}
+
+.about-text h2 {
+    font-size: 55px;
+    font-weight: 500;
+}
+
+.about-text p {
+    color: #78685c;
+    line-height: 2;
+    margin-top: 20px;
+}
+
+/* SERVICES */
+
+.services {
+    background: #211711;
+    color: white;
+}
+
+.services .section-title h2 {
+    color: white;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.service-card {
+    background: #302219;
+    border: 1px solid #5a4230;
+    transition: .4s;
+    overflow: hidden;
+}
+
+.service-card:hover {
+    transform: translateY(-12px);
+    border-color: var(--gold);
+}
+
+.service-image {
+    height: 300px;
+    background-position: center;
+    background-size: cover;
+}
+
+.service-info {
+    padding: 25px;
+}
+
+.service-info h3 {
+    font-size: 29px;
+    color: var(--gold);
+}
+
+.service-info p {
+    color: #c8b9aa;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-top: 12px;
+}
+
+.service-link {
+    display: inline-block;
+    margin-top: 22px;
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+/* GALLERY */
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.gallery-item {
+    height: 340px;
+    background-size: cover;
+    background-position: center;
+    transition: .4s;
+}
+
+.gallery-item:hover {
+    transform: scale(1.02);
+}
+
+/* REVIEWS */
+
+.reviews {
+    background: #eee3d5;
+    text-align: center;
+}
+
+.review-box {
+    max-width: 750px;
+    margin: auto;
+}
+
+.stars {
+    color: #bd9451;
+    letter-spacing: 5px;
+    font-size: 23px;
+}
+
+.review-box p {
+    font-family: 'Cormorant Garamond';
+    font-size: 30px;
+    line-height: 1.6;
+    margin: 25px 0;
+}
+
+/* BOOKING */
+
+.booking {
+    text-align: center;
+    background: #211711;
+    color: white;
+}
+
+.booking h2 {
+    font-size: 65px;
+    font-weight: 500;
+}
+
+.booking p {
+    color: #c8b9aa;
+    margin-top: 20px;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 55px 8%;
+    background: #160f0b;
+    color: white;
+    text-align: center;
+}
+
+footer h2 {
+    color: var(--gold);
+    font-size: 35px;
+}
+
+footer p {
+    color: #a99b8e;
+    font-size: 12px;
+    margin-top: 15px;
+}
+
+/* FLOATING WHATSAPP */
+
+.whatsapp {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #25d366;
+    color: white;
+    padding: 16px 22px;
+    border-radius: 40px;
+    z-index: 100;
+    font-size: 13px;
+    box-shadow: 0 5px 20px #0003;
+}
+
+/* DETAIL PAGE */
+
+.detail-hero {
+    background: var(--dark);
+    color: white;
+    min-height: 250px;
+    padding: 75px 8%;
+}
+
+.detail-hero h1 {
+    font-size: 65px;
+    color: var(--gold);
+}
+
+.detail-layout {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.detail-photo {
+    min-height: 500px;
+    background-size: cover;
+    background-position: center;
+}
+
+.detail-content h2 {
+    font-size: 48px;
+    font-weight: 500;
+}
+
+.detail-content p {
+    color: #78685c;
+    line-height: 2;
+    margin-top: 20px;
+}
+
+.detail-content ul {
+    margin: 25px 0 0 20px;
+    line-height: 2.2;
+    color: #78685c;
+}
+
+.back-btn {
+    display: inline-block;
+    margin-top: 25px;
+    color: var(--gold);
+}
+
+@media(max-width:900px) {
+
+    header {
+        padding: 20px 5%;
+        height: auto;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .service-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about,
+    .detail-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width:550px) {
+
+    section {
+        padding: 70px 6%;
+    }
+
+    .hero {
+        min-height: 570px;
+    }
+
+    .service-grid,
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-title h2 {
+        font-size: 42px;
+    }
+
+    .booking h2 {
+        font-size: 45px;
+    }
+
+    .detail-hero h1 {
+        font-size: 45px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">ACHAL'S</div>
+
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="#about">ABOUT</a>
+        <a href="#services">SERVICES</a>
+        <a href="#gallery">GALLERY</a>
+        <a href="#contact">CONTACT</a>
+    </nav>
+
+</header>
+
+<main id="mainContent">
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <div class="tag">THE ART OF TRADITION</div>
+
+        <h1>
+            Beauty in<br>
+            Every <span>Detail.</span>
+        </h1>
+
+        <p>
+            Experience the timeless beauty of traditional
+            mehndi art, crafted with passion, elegance
+            and perfection.
+        </p>
+
+        <a href="#services" class="gold-btn">
+            EXPLORE OUR SERVICES
+        </a>
+
+    </div>
+
+</section>
+
+<section id="about">
+
+    <div class="about">
+
+        <div class="about-image"></div>
+
+        <div class="about-text">
+
+            <small>OUR STORY</small>
+
+            <h2>
+                Art That Tells<br>
+                Your Story.
+            </h2>
+
+            <p>
+                Welcome to Achal's Mehandi Arts.
+
+                We believe that every mehndi design
+                tells a beautiful story. Our goal is to
+                make your special moments more
+                memorable with elegant and detailed
+                mehndi artwork.
+            </p>
+
+            <p>
+                From beautiful bridal patterns to
+                modern Arabic designs, every creation
+                is made with creativity and care.
+            </p>
+
+            <a href="#services" class="gold-btn">
+                DISCOVER MORE
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="services" id="services">
+
+    <div class="section-title">
+
+        <small>WHAT WE CREATE</small>
+
+        <h2>Our Signature Services</h2>
+
+    </div>
+
+    <div class="service-grid" id="serviceGrid"></div>
+
+</section>
+
+<section id="gallery">
+
+    <div class="section-title">
+
+        <small>OUR PORTFOLIO</small>
+
+        <h2>Art Gallery</h2>
+
+    </div>
+
+    <div class="gallery-grid" id="galleryGrid"></div>
+
+</section>
+
+<section class="reviews">
+
+    <div class="section-title">
+
+        <small>CLIENT LOVE</small>
+
+        <h2>What Clients Say</h2>
+
+    </div>
+
+    <div class="review-box">
+
+        <div class="stars">★★★★★</div>
+
+        <p>
+            "Beautiful designs, wonderful detailing
+            and a memorable experience."
+        </p>
+
+        <small>ACHAL'S MEHANDI ARTS</small>
+
+        <p style="font-family:DM Sans;font-size:13px">
+            Google listing: 4.9/5 rating · 55 reviews
+        </p>
+
+    </div>
+
+</section>
+
+<section class="booking" id="contact">
+
+    <small style="color:var(--gold);letter-spacing:4px">
+        MAKE YOUR MOMENT SPECIAL
+    </small>
+
+    <h2>Let's Create Magic.</h2>
+
+    <p>
+        Book your special mehndi appointment today.
+    </p>
+
+    <a class="gold-btn" id="bookingButton">
+        BOOK YOUR APPOINTMENT
+    </a>
+
+    <br>
+
+    <a class="back-btn" href="https://www.google.com/maps/search/?api=1&query=Achal%27s+Mehndi+Artist+Gondia">
+        VIEW LOCATION
+    </a>
+
+    <br><br>
+
+    <a class="back-btn" href="https://www.instagram.com/achals_mehndi_art?utm_source=ig_web_button_share_sheet&knvt=ZDNlZDc0MzIxNw==">
+        FOLLOW US ON INSTAGRAM
+    </a>
+
+</section>
+
+</main>
+
+<footer>
+
+    <h2>ACHAL'S MEHANDI ARTS</h2>
+
+    <p>Where Tradition Meets Elegance.</p>
+
+    <p>Ghat Road, Near Circus Ground, Ganesh Nagar, Gondia, Maharashtra 441601</p>
+
+    <p>© 2026 Achal's Mehandi Arts. All Rights Reserved.</p>
+
+</footer>
+
+<a class="whatsapp" id="whatsappButton">
+    WhatsApp Booking
+</a>
+
+<script>
+
+/* BUSINESS INFORMATION */
+
+const BUSINESS = {
+    phone: "919359899760",
+    instagram: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QBnHaa3pkn3E8_gmE8zTc2BFHdsOH3MAPhwAAliNo8MKaKMunLoiWlAtA7zxGpVbxp9wAa23geN_FhZez_fYP31PHf32Ry32iQIQnDMqid5h_jBnG1EfL7DWFLhS4vZCRoOsnP=s1360-w1360-h1020-rw"
+};
+
+/* IMAGE LINKS
+   Replace these when original portfolio images are available.
+*/
+
+const IMAGES = {
+    hero: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q8A3CZZjXpwh51-tW6HDLXehg3-z8Nc7flDTTdu1HuVMIZWcKPBA7Zz9iuDNw8wzHzgm4Jo7nrPpF_9Qcfktq2Jmpx6giRCXANtTMNXmJJ7QqcguHmO3DzVCqjAPIKLndqY6uicg=s1360-w1360-h1020-rw",
+    about: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RxW8Z9MfnWP5kjarxXdERWiComg66uLoMTSQfZ2zdZA8a1yPOKNiWN-T2xsg5sHrScvFzsXfd7SR2jXj9C3vZsjBlUfCklS3XU6qb_ChS98PwSxGbKC9o5vwmoFlX4R-SU8UEdcw=s1360-w1360-h1020-rw",
+
+    bridal: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QlMOp0oVp8hy14D29RQso1CIFkB-kuP3s9cvGf-AijEsLxb1a-DbbgYqXcT7vEGce5hpC6baDnCZSvQ4isscbkVvUPybcZYKEpdh7V2C98cXqnbM-DGsPtYCzohQ3qSOF2YdOLpw=s1360-w1360-h1020-rw",
+    arabic: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SYOoum8jXOrafEuzZKqYUkTtxSIomwgO6NO4wVw-E8vPCCagMNYLS4MEdQcC31y03d9Ilm3Bg9yVjfKeVJeh6dojEmAXgj-s5thURtLVU1mtNzspZpm20kw41LjimOsIQda1dB=s1360-w1360-h1020-rw",
+    engagement: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9THXLdokXhRKoS4EjbEDrogA93g38Z1V9E25slpbY6GJlFLtnwok0FXFjN3UAellKXWn0IlIUfoJlSA7Cryo1hd-ORTGwR4xHjcVcPWol0PNinaI0YKYNk-X8Q_yWXiQbZ8-e0Ltg=s1360-w1360-h1020-rw",
+    party: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RoqK-nfC3RcQEEMuBVl-HywF2I9cx6_MumNev891NdU3fVW9llH0bAvUGGNBdqlou5Dj16RM1lyFX6RMCBhx-XuIRKdYX2DRVHdTOSn8HSIv-lzL7zj235iAqBcw16iQYZtqpIFA=s1360-w1360-h1020-rw",
+
+    gallery1: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RF40u3LgprlZusgnVYLCljJ54ExlUofKow1mqbatI7uL_IDnZPf1Lm766qNleYvIaUwQX0IxSyFvt5_LdE-a0smpoSTjfzX4prjAsHvGXz5I7PhnR7tUyy5qkLY8HfIFh6XoLN2A=s1360-w1360-h1020-rw",
+    gallery2: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SuWQwUETXkbA6IwGs0dxbZgpA-X5pQw6N9zAbhtYGB-7tA_478yrpE5R5X9ifAmoUasxxbb-CV5B2fhtckEnHT0CXYz2Vo8LUGxm8PsLUfecRcuYAPCiRFWC0N4qBgTJz2xBqOZQ=s1360-w1360-h1020-rw",
+    gallery3: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RihiRJq0jwIP1qdQcZ235tQojgixwYKsmCb07XJbVSXuEvyK91Uo9hoBPv1eVxNIDaORND7rJ1Xott4Jok6ChX2kU3-bfFr2E4o3NJJGR1Z3_IGMNG-QhdreHNn9IaPghC9-c=s1360-w1360-h1020-rw",
+    gallery4: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QLHu7eqT999SGiVrOM3S7-Tw-5o_JdHv33l8WsEOutaq6vAjUEwq5pPgMwOHL7SJ7sJgZd_SH3vurd3WIE95FOYie0GtURYcJAq324bhtdYIckU-RUnbcQ4vQgQLA1IS9x5QHB=s1360-w1360-h1020-rw",
+    gallery5: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TiH44QqEop4DSj07UBJ_FPLb3ih8xPvwaFuP16M-_EtRaVhOhi_qFqh5nQzpQFIiETQ_rJlxy_zUWDEfO21aY7VoAyTwRsj4AohqAq4vbc3OKvGbOc4xg4aSY-GStd_ZhdraCicA=s1360-w1360-h1020-rw",
+    gallery6: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QP_Xlv1Fyoo64g-gVW_d-rsx4SdDEm2FPpmiigBtWmI5dpEstBcVBacgN6cqd6-UrRqm_w2sgy5NbgBHnZnLTPU8rplOLvzbQymllslB7QUNURGGhcLXaV00dZz8Fh2CIdmPkd=s1360-w1360-h1020-rw"
+};
+
+/* SERVICES DATA */
+
+const services = [
+
+{
+    id: "bridal",
+    name: "Bridal Mehndi",
+    short: "Elegant and intricate bridal mehndi designs.",
+    description: "Make your wedding day unforgettable with detailed bridal mehndi artwork. Designs can be customized according to your preferences.",
+    image: IMAGES.bridal,
+    features: [
+        "Detailed bridal patterns",
+        "Customized designs",
+        "Traditional and modern styles",
+        "Wedding-special artwork"
+    ]
+},
+
+{
+    id: "arabic",
+    name: "Arabic Mehndi",
+    short: "Beautiful flowing Arabic patterns.",
+    description: "Explore elegant Arabic mehndi designs featuring beautiful floral patterns and stylish detailing.",
+    image: IMAGES.arabic,
+    features: [
+        "Floral patterns",
+        "Elegant designs",
+        "Modern Arabic styles",
+        "Customized artwork"
+    ]
+},
+
+{
+    id: "engagement",
+    name: "Engagement Mehndi",
+    short: "Special designs for your special occasion.",
+    description: "Celebrate your engagement with beautiful mehndi designs created to complement your special occasion.",
+    image: IMAGES.engagement,
+    features: [
+        "Elegant occasion designs",
+        "Personalized patterns",
+        "Traditional artwork",
+        "Custom design requests"
+    ]
+},
+
+{
+    id: "party",
+    name: "Party Mehndi",
+    short: "Stylish mehndi for every celebration.",
+    description: "Add a beautiful traditional touch to festivals, parties and family celebrations.",
+    image: IMAGES.party,
+    features: [
+        "Stylish patterns",
+        "Simple and detailed options",
+        "Festival designs",
+        "Custom requests"
+    ]
+}
+
+];
+
+/* IMAGE FALLBACK */
+
+function imageStyle(src) {
+
+    if (!src || src === "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S_oCksx-lvAyHVoYYBTJ0lhaGM0w54tClw-LnhQh0KLvXsPyztSqDlhxcpRRggHcj5YVM2Fv4-jHl9CVNJ8jpI0KuCj8rR95b4_DJoFvc37l20uzujpHQYN7Rw9de_zR4_AUWL=s1360-w1360-h1020-rw") {
+        return "background:linear-gradient(135deg,#4b3022,#b18b5a,#24170f)";
+    }
+
+    return `background-image:url("${src}")`;
+
+}
+
+/* SERVICE CARDS */
+
+const serviceGrid = document.getElementById("serviceGrid");
+
+services.forEach(service => {
+
+    serviceGrid.innerHTML += `
+
+        <div class="service-card">
+
+            <div class="service-image"
+            style='${imageStyle(service.image)}'></div>
+
+            <div class="service-info">
+
+                <h3>${service.name}</h3>
+
+                <p>${service.short}</p>
+
+                <a class="service-link"
+                href="?service=${service.id}"
+                target="_blank">
+
+                    EXPLORE SERVICE →
+
+                </a>
+
+            </div>
+
+        </div>
+
+    `;
+
+});
+
+/* GALLERY */
+
+const galleryGrid = document.getElementById("galleryGrid");
+
+for (let i = 1; i <= 6; i++) {
+
+    galleryGrid.innerHTML += `
+
+        <div class="gallery-item"
+        style='${imageStyle(IMAGES["gallery" + i])}'>
+
+        </div>
+
+    `;
+
+}
+
+/* BOOKING BUTTON */
+
+function bookingMessage(serviceName = "") {
+
+    const message = encodeURIComponent(
+        "Hello Achal's Mehandi Arts! I would like to enquire about " +
+        (serviceName || "your mehndi services") +
+        ". Please share the details."
+    );
+
+    window.open(
+        "https://wa.me/" + BUSINESS.phone + "?text=" + message,
+        "_blank"
+    );
+
+}
+
+document.getElementById("bookingButton").onclick = () => {
+    bookingMessage();
+};
+
+document.getElementById("whatsappButton").onclick = () => {
+    bookingMessage();
+};
+
+/* SEPARATE SERVICE DETAIL PAGE */
+
+const params = new URLSearchParams(window.location.search);
+
+const selectedService = params.get("service");
+
+if (selectedService) {
+
+    const service = services.find(s => s.id === selectedService);
+
+    if (service) {
+
+        document.title = service.name + " | Achal's Mehandi Arts";
+
+        document.getElementById("mainContent").innerHTML = `
+
+            <div class="detail-hero">
+
+                <small style="color:var(--gold);letter-spacing:4px">
+                    ACHAL'S MEHANDI ARTS
+                </small>
+
+                <h1>${service.name}</h1>
+
+                <p style="margin-top:15px;color:#d5c5b4">
+                    The beauty of tradition, crafted with elegance.
+                </p>
+
+            </div>
+
+            <section>
+
+                <div class="detail-layout">
+
+                    <div class="detail-photo"
+                    style='${imageStyle(service.image)}'>
+                    </div>
+
+                    <div class="detail-content">
+
+                        <small style="color:var(--gold)">
+                            OUR SPECIALITY
+                        </small>
+
+                        <h2>${service.name}</h2>
+
+                        <p>${service.description}</p>
+
+                        <h3 style="margin-top:25px">
+                            What We Offer
+                        </h3>
+
+                        <ul>
+                            ${service.features.map(item =>
+                                `<li>${item}</li>`
+                            ).join("")}
+                        </ul>
+
+                        <button class="gold-btn"
+                        onclick="bookingMessage('${service.name}')">
+
+                            ENQUIRE ON WHATSAPP
+
+                        </button>
+
+                        <br>
+
+                        <a class="back-btn" href="index.html#services">
+                            ← BACK TO ALL SERVICES
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        `;
+
+        document.querySelector("nav").style.display = "none";
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>
